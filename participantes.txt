@@ -1,0 +1,25 @@
+Nome: Vinicius Soares | Cargo: CEO | Empresa: PrimeSoft Desenvolvimento LTDA | Tipo: Evento de TI
+Nome: Kendra Suamy
+ | Cargo: Assistente
+ | Empresa: PrimeSoft Desenvolvimento LTDA
+ | Tipo: Treinamento
+ Nome: Nayrla Guedes
+ | Cargo: Estagiaria
+ | Empresa: PrimeSoft Desenvolvimento LTDA
+ | Tipo: Treinamento
+  |Nome: fwsfwf
+ | Cargo: wfwf
+ | Empresa: fwfw
+ | Tipo: Treinamento
+ |Nome: erere
+ | Cargo: rere
+ | Empresa: rere
+ | Tipo: Treinamento
+ | Nome: fef
+ | Cargo: fefe
+ | Empresa: fefe
+ | Tipo: Treinamento
+ | Nome: Vinicius Soares
+ | Cargo: CEO
+ | Empresa: Dell
+ | Tipo: Evento de TI
